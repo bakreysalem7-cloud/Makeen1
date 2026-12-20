@@ -12,6 +12,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Unzip project
+        run: unzip -o Makeen_Android_Kotlin_GitHub.zip
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
